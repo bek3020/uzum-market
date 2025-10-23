@@ -3,9 +3,189 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>UZUM-MARKET</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+      <link rel="stylesheet" href="style.css">
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
   </head>
   <body>
-    <script src="app.js"></script>
+      <header class="header flex flex-col items-center">
+        <div class="w-full bg-gray-100 text-sm text-gray-700 border-b">
+        <div class="wropper max-w-[1240px] mx-auto px-4">
+  <div class="container mx-auto flex justify-between items-center px-4 py-2">
+
+    <div class="flex items-center gap-4 flex-wrap">
+      <p class="flex items-center gap-1">
+        <i class="fa-solid fa-location-dot text-purple-600"></i>
+        <span>Shahar:</span>
+        <a href="#" class="underline hover:text-purple-600 transition">Toshkent</a>
+      </p>
+      <a href="#" class="hover:text-purple-600 transition">Topshirish punktlari</a>
+    </div>
+
+    <div class="hidden md:flex items-center gap-5">
+      <a href="#" class="text-purple-600 font-medium hover:underline">Uzumda soting</a>
+      <a href="#" class="hover:text-purple-600 transition">Savol-javoblar</a>
+      <a href="#" class="hover:text-purple-600 transition">Buyurtmalarim</a>
+      <a href="#" class="hover:text-purple-600 transition flex items-center gap-1">
+           <select id="languageSelect"
+                class="appearance-none bg-white border border-gray-300 rounded-md pl-10 pr-8 py-2 text-sm shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-400 cursor-pointer">
+          <option value="uz" data-img="img/uz.png">O‘zbekcha</option>
+          <option value="ru" data-img="img/ru.png">Русский</option>
+          <option value="en" data-img="img/en.png">English</option>
+        </select>
+      </a>
+    </div>
+    <button id="topMenuBtn" class="md:hidden text-xl text-gray-700">
+      <i class="fa-solid fa-ellipsis-vertical"></i>
+    </button>
+</div>
+</div>
+<div class="container mx-auto px-4 py-3 flex items-center justify-between gap-4">
+            
+            <a href="#" class="flex items-center space-x-1 min-w-max">
+                <div class="h-6 w-6 rounded-full bg-uzum-purple flex items-center justify-center">
+
+                </div>
+                <img src="img/logo.png" alt="">
+            </a>
+
+            <button class="flex items-center justify-center bg-uzum-light-purple text-uzum-purple font-semibold py-2 px-4 rounded-lg min-w-[120px] hover:bg-uzum-light-purple/80 transition duration-150 mr-4 hidden md:flex">
+                <i class="fas fa-list-ul mr-2"></i> 
+                Katalog
+            </button>
+
+            <div class="flex flex-1 max-w-xl border border-uzum-light-purple rounded-lg overflow-hidden order-3 md:order-none">
+                <input 
+                    type="text" 
+                    placeholder="Mahsulotlar va turkumlar izlash" 
+                    class="w-full py-2 px-4 text-gray-700 focus:outline-none focus:ring-0"
+                >
+                <button class="bg-search-bg px-4 text-gray-600 hover:bg-gray-200 transition duration-150">
+                    <i class="fas fa-search text-lg"></i>
+                </button>
+            </div>
+
+            <nav class="flex items-center space-x-6 text-sm min-w-max hidden sm:flex">
+                <a href="#" class="action-item">
+                    <i class="fas fa-user text-xl"></i>
+                    <span class="mt-1">Kirish</span>
+                </a>
+                <a href="#" class="action-item">
+                    <i class="fas fa-heart text-xl"></i>
+                    <span class="mt-1">Saralangan</span>
+                </a>
+                <a href="#" class="action-item">
+                    <i class="fas fa-shopping-bag text-xl"></i>
+                    <span class="mt-1">Savat</span>
+                </a>
+            </nav>
+
+            <nav class="flex items-center space-x-4 text-sm min-w-max sm:hidden">
+                <a href="#" class="text-gray-700 hover:text-blue-600"><i class="fas fa-user text-xl"></i></a>
+                <a href="#" class="text-gray-700 hover:text-blue-600"><i class="fas fa-shopping-bag text-xl"></i></a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="bg-white border-b border-gray-100 hidden mb-[30px] md:block">
+        <div class="container mx-auto px-4 py-2">
+            <nav class="flex space-x-6 overflow-x-auto whitespace-nowrap scrollbar-hide">
+                
+                <a href="#" class="category-pill bg-category-purple text-uzum-purple">
+                    <i class="fas fa-school mr-1"></i> Maktab bozori
+                </a>
+                <a href="#" class="category-pill bg-category-pink text-pink-600">
+                    <i class="fas fa-sun mr-1"></i> Yozgi savdo
+                </a>
+                <a href="#" class="category-pill bg-category-gray text-gray-700">
+                    <i class="fas fa-pencil-alt mr-1"></i> Kanselyariya
+                </a>
+                <a href="#" class="category-pill bg-category-red text-red-600 font-bold">
+                    Nasiya
+                </a>
+                <a href="#" class="text-gray-700 hover:text-uzum-purple transition duration-150">Elektronika</a>
+                <a href="#" class="text-gray-700 hover:text-uzum-purple transition duration-150">Maishiy texnika</a>
+                <a href="#" class="text-gray-700 hover:text-uzum-purple transition duration-150">Kiyim</a>
+                <a href="#" class="text-gray-700 hover:text-uzum-purple transition duration-150">Poyabzallar</a>
+                <a href="#" class="text-gray-700 hover:text-uzum-purple transition duration-150">Aksessuarlar</a>
+                <a href="#" class="text-gray-700 hover:text-uzum-purple transition duration-150">Go'zallik va parvarish</a>
+                <a href="#" class="text-gray-700 hover:text-uzum-purple transition duration-150">Salomatlik</a>
+                
+                <a href="#" class="text-gray-700 hover:text-uzum-purple transition duration-150 flex items-center">
+                    Yana <i class="fas fa-angle-down ml-1 text-sm"></i>
+                </a>
+            </nav>
+        </div>
+    </div>
+    </header>
+     <section class="wropper ">
+         <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <img src="img/banner_img.png" alt="">
+      </div>
+      <div class="swiper-slide">
+        <img src="img/banner_img1.png" alt="">
+      </div>
+      <div class="swiper-slide">
+        <img src="img/banner_img2.png" alt="">
+      </div>
+      <div class="swiper-slide">
+        <img src="img/banner_img3.png" alt="">
+      </div>
+      <div class="swiper-slide">
+        <img src="img/banner_img2.png" alt="">
+      </div>
+      
+    </div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+    <div class="autoplay-progress">
+      <svg viewBox="0 0 48 48">
+        <circle cx="24" cy="24" r="20"></circle>
+      </svg>
+      <span></span>
+    </div>
+  </div>
+     </section>
+     <div id="productGrid" class="grid gap-6 px-6 
+    sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 
+    w-full max-w-7xl mx-auto">
+  </div>
+
+
+      <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script>
+    const progressCircle = document.querySelector(".autoplay-progress svg");
+    const progressContent = document.querySelector(".autoplay-progress span");
+    var swiper = new Swiper(".mySwiper", {
+      spaceBetween: 30,
+      centeredSlides: true,
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev"
+      },
+      on: {
+        autoplayTimeLeft(s, time, progress) {
+          progressCircle.style.setProperty("--progress", 1 - progress);
+          progressContent.textContent = `${Math.ceil(time / 1000)}s`;
+        }
+      }
+    });
+  </script>
+    <script src="app.jsS"></script>
   </body>
 </html>
